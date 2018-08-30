@@ -1,7 +1,7 @@
 # 2018 学习的相关内容
 
 
-##  [关于vue](./canvas/README.md) 
+##  [关于vue](./canvas) 
 
 ##  canvas学习整理
 
